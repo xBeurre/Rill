@@ -1,0 +1,37 @@
+# Rill
+
+Base URL: https://xbeurre.github.io/Rill/
+
+> A small, fast, quiet native web browser for Linux built with Rust, GTK 3, and WebKitGTK 4.1 — vertical or top tabs, Spaces, and 15,775 built-in EasyList + EasyPrivacy rules with no bundled Chromium, no account, and no telemetry.
+
+### Quick Facts
+- **Platform**: Linux (tested on X11 Openbox and Wayland Sway)
+- **Stack**: Rust (1.89+), GTK 3, WebKitGTK 4.1, SQLite (XDG local profile), system GStreamer plugins
+- **Latest Release**: v1.1.0 (MIT License)
+- **Author**: Alexandre Galke ([xBeurre on GitHub](https://github.com/xBeurre), [Main Site](https://xbeurre.github.io/))
+
+## Machine-Readable Endpoints
+- [Full Reference (llms-full.txt)](https://xbeurre.github.io/Rill/llms-full.txt): Complete single-file Markdown documentation covering features, shortcuts, installation, build-from-source commands, and honest caveats.
+- [Homepage Markdown Mirror](https://xbeurre.github.io/Rill/index.html.md): Clean Markdown version of the main Rill product page.
+- [Screenshots Markdown Mirror](https://xbeurre.github.io/Rill/screenshots.html.md): Structured catalog of all 20 desktop screenshots in Light and Dark themes.
+- [XML Sitemap](https://xbeurre.github.io/Rill/sitemap.xml): Sitemap indexing Rill's web pages and Markdown mirrors.
+- [Author Root llms.txt](https://xbeurre.github.io/llms.txt): Root discovery index for all projects by Alexandre Galke (xBeurre).
+
+## Website Pages
+- [Rill Home](https://xbeurre.github.io/Rill/): Overview, feature highlights, dynamic latest-release download workbench, build-from-source instructions, and "Before you switch" caveats.
+- [Screenshots Gallery](https://xbeurre.github.io/Rill/screenshots.html): Twenty real captures across browsing, vertical sidebar, top tabs, Spaces, omnibox, settings, and in-tab onboarding.
+
+## Releases & Source Code
+- [GitHub Repository](https://github.com/xBeurre/Rill): Rust source code, packaging, tests, and documentation.
+- [Latest Release (v1.1.0)](https://github.com/xBeurre/Rill/releases/tag/v1.1.0): Prebuilt Linux AppImage, SHA-256 sidecar, signature, and release notes.
+- [All Releases](https://github.com/xBeurre/Rill/releases): Full release archive.
+
+## Technical Documentation
+- [Architecture](https://github.com/xBeurre/Rill/blob/main/docs/ARCHITECTURE.md): Rust, GTK 3, WebKitGTK 4.1, and SQLite profile design.
+- [Extensions](https://github.com/xBeurre/Rill/blob/main/docs/EXTENSIONS.md): Content-script add-on support and explicit limits vs. WebExtensions.
+- [Testing](https://github.com/xBeurre/Rill/blob/main/docs/TESTING.md): Automated and desktop testing notes.
+- [Differences & Limits](https://github.com/xBeurre/Rill/blob/main/docs/LIMITS.md): Explicit boundaries and known platform caveats.
+
+## Optional
+- [README](https://github.com/xBeurre/Rill/blob/main/README.md): Build prerequisites, Cargo commands, and memory measurement notes.
+- [CHANGELOG](https://github.com/xBeurre/Rill/blob/main/CHANGELOG.md): Version-by-version changelog.

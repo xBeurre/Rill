@@ -1,0 +1,56 @@
+# Rill — Complete Reference
+
+Canonical URL: https://xbeurre.github.io/Rill/
+Screenshots: https://xbeurre.github.io/Rill/screenshots.html
+Repository: https://github.com/xBeurre/Rill
+Latest Release: v1.1.0 (https://github.com/xBeurre/Rill/releases/tag/v1.1.0)
+License: MIT
+Author: Alexandre Galke (xBeurre) — https://xbeurre.github.io/
+
+> Rill is a small, fast, quiet native web browser for Linux built with Rust, GTK 3, and WebKitGTK 4.1. Zero bundled Chromium or Electron, no account prompt, and no telemetry.
+
+---
+
+## Core Capabilities
+
+- **Two Exclusive Tab Layouts**: Switch between a vertical tab sidebar (`Ctrl+S`) and a horizontal top tab strip, with pinned site favicons and drag-and-drop or keyboard reordering.
+- **Named Spaces**: Separate work, reading, and personal tabs into named Spaces (note: Spaces share the same local profile cookies and history).
+- **Native Content Blocker**: 15,775 compiled EasyList and EasyPrivacy rules enforced directly by WebKitGTK's native content-filter engine from first launch, plus per-site element hiding (`Ctrl+Shift+H`) and per-site blocker toggle.
+- **Unified Omnibox (`Ctrl+L`)**: Search open tabs (Space-aware), bookmarks, history, keyword shortcuts, and default search engine (Startpage default; Ecosia, DuckDuckGo, Google, Bing, Brave supported). Live search suggestions are opt-in and never sent in private tabs or for typed URLs.
+- **Reading Mode (`Ctrl+Shift+R`)**: Strips page clutter down to clean typography matched to the desktop theme.
+- **Privacy & Local Profile**: Private tabs use WebKit's ephemeral data store. Per-site permission controls cover notifications, location, camera, microphone, and clipboard. Profile data lives in SQLite under the XDG data directory, with exportable/importable layout and appearance settings plus bookmark/history import from six other browsers.
+- **Automatic Idle Tab Sleep**: Background tabs release their WebKit view after 10 minutes of inactivity to reclaim memory, while tabs playing audio remain active.
+- **Calm In-Tab First Run**: First launch opens in a normal browser tab with live previews of System/Light/Dark theme, Top tabs/Sidebar layout, and search engine, or pressing `Esc` starts immediately with defaults.
+
+---
+
+## Download & Build From Source
+
+- **Prebuilt Releases**: https://github.com/xBeurre/Rill/releases/latest
+- **Build Requirements**: Stable Rust 1.89+, GTK 3, WebKitGTK 4.1, and system GStreamer media plugins (`gst-plugins-good`, `gst-libav`).
+- **Build Commands** (Cargo package and binary keep the name `search` to preserve existing profiles):
+  ```sh
+  CARGO_TARGET_DIR=target/rill cargo build --release --bin search
+  ./target/rill/release/search
+  ```
+
+---
+
+## Honest Caveats ("Before You Switch")
+
+- **Extensions & Password Managers**: No Chrome Web Store installs, extension popups, full WebExtensions APIs, Bitwarden/1Password add-ons, or passkeys. Simple content-script add-ons can be loaded manually.
+- **Linux Compatibility**: Prebuilt AppImages target current rolling Linux distributions (v1.1.0 AppImage requires glibc 2.44+); older distributions should build from source against system WebKitGTK. Tested on X11 Openbox and Wayland Sway; KDE, Hyprland, and Omarchy are not yet verified.
+- **Media & DRM**: Standard web video/audio uses system GStreamer plugins; copy-protected DRM streams are not supported.
+- **Accounts, Sync & Windows**: All data stays strictly local with no cloud sync. Currently runs as a single window organized with Spaces and tabs.
+
+---
+
+## Documentation Links
+
+- Website: https://xbeurre.github.io/Rill/
+- Screenshots (20 Light & Dark captures): https://xbeurre.github.io/Rill/screenshots.html
+- Architecture: https://github.com/xBeurre/Rill/blob/main/docs/ARCHITECTURE.md
+- Extensions: https://github.com/xBeurre/Rill/blob/main/docs/EXTENSIONS.md
+- Testing: https://github.com/xBeurre/Rill/blob/main/docs/TESTING.md
+- Limits: https://github.com/xBeurre/Rill/blob/main/docs/LIMITS.md
+- Author Root `llms.txt`: https://xbeurre.github.io/llms.txt
