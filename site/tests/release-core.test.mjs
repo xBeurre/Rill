@@ -37,29 +37,29 @@ const LIVE_V110_FIXTURE = {
   name: 'Rill 1.1.0',
   draft: false,
   prerelease: false,
-  html_url: 'https://github.com/INDAR-Beurre/Rill/releases/tag/v1.1.0',
+  html_url: 'https://github.com/xBeurre/Rill/releases/tag/v1.1.0',
   published_at: '2026-11-27T21:15:09Z',
   assets: [
     {
       name: 'Rill-1.1.0-x86_64.AppImage',
       size: 132176376,
       digest: 'sha256:4fa30c48454b8ada52d23e9317cb40537f1ad25be1355a64c5fd88328bb655e2',
-      browser_download_url: 'https://github.com/INDAR-Beurre/Rill/releases/download/v1.1.0/Rill-1.1.0-x86_64.AppImage',
+      browser_download_url: 'https://github.com/xBeurre/Rill/releases/download/v1.1.0/Rill-1.1.0-x86_64.AppImage',
     },
     {
       name: 'Rill-1.1.0-x86_64.AppImage.sha256',
       size: 93,
-      browser_download_url: 'https://github.com/INDAR-Beurre/Rill/releases/download/v1.1.0/Rill-1.1.0-x86_64.AppImage.sha256',
+      browser_download_url: 'https://github.com/xBeurre/Rill/releases/download/v1.1.0/Rill-1.1.0-x86_64.AppImage.sha256',
     },
   ],
 };
 
-test('normalizes actual v1.1.0 release from redirected INDAR-Beurre/Rill URLs', () => {
+test('normalizes actual v1.1.0 release from redirected xBeurre/Rill URLs', () => {
   const release = normalizeReleasePayload(LIVE_V110_FIXTURE);
   assert.ok(release);
   assert.equal(release.tag, 'v1.1.0');
   assert.equal(release.version, '1.1.0');
-  assert.equal(release.htmlUrl, 'https://github.com/INDAR-Beurre/Rill/releases/tag/v1.1.0');
+  assert.equal(release.htmlUrl, 'https://github.com/xBeurre/Rill/releases/tag/v1.1.0');
   assert.equal(release.packages.length, 1);
 
   const pkg = release.packages[0];
@@ -81,43 +81,43 @@ test('supports all five package formats, multi-arch, SHA256SUMS.txt, and .asc/.s
     name: 'Rill 1.2.0',
     draft: false,
     prerelease: false,
-    html_url: 'https://github.com/INDAR-Beurre/search-linux/releases/tag/v1.2.0',
+    html_url: 'https://github.com/xBeurre/search-linux/releases/tag/v1.2.0',
     published_at: '2026-12-10T12:00:00Z',
     assets: [
       {
         name: 'rill_1.2.0_amd64.deb',
         size: 42000000,
-        browser_download_url: 'https://github.com/INDAR-Beurre/search-linux/releases/download/v1.2.0/rill_1.2.0_amd64.deb',
+        browser_download_url: 'https://github.com/xBeurre/search-linux/releases/download/v1.2.0/rill_1.2.0_amd64.deb',
       },
       {
         name: 'rill-1.2.0-1.x86_64.rpm',
         size: 43000000,
-        browser_download_url: 'https://github.com/INDAR-Beurre/search-linux/releases/download/v1.2.0/rill-1.2.0-1.x86_64.rpm',
+        browser_download_url: 'https://github.com/xBeurre/search-linux/releases/download/v1.2.0/rill-1.2.0-1.x86_64.rpm',
       },
       {
         name: 'rill-1.2.0-1-x86_64.pkg.tar.zst',
         size: 41000000,
-        browser_download_url: 'https://github.com/INDAR-Beurre/search-linux/releases/download/v1.2.0/rill-1.2.0-1-x86_64.pkg.tar.zst',
+        browser_download_url: 'https://github.com/xBeurre/search-linux/releases/download/v1.2.0/rill-1.2.0-1-x86_64.pkg.tar.zst',
       },
       {
         name: 'rill-1.2.0-arm64.tar.gz',
         size: 40000000,
-        browser_download_url: 'https://github.com/INDAR-Beurre/search-linux/releases/download/v1.2.0/rill-1.2.0-arm64.tar.gz',
+        browser_download_url: 'https://github.com/xBeurre/search-linux/releases/download/v1.2.0/rill-1.2.0-arm64.tar.gz',
       },
       {
         name: 'Rill-1.2.0-x86_64.AppImage',
         size: 130000000,
-        browser_download_url: 'https://github.com/INDAR-Beurre/search-linux/releases/download/v1.2.0/Rill-1.2.0-x86_64.AppImage',
+        browser_download_url: 'https://github.com/xBeurre/search-linux/releases/download/v1.2.0/Rill-1.2.0-x86_64.AppImage',
       },
       {
         name: 'Rill-1.2.0-x86_64.AppImage.asc',
         size: 833,
-        browser_download_url: 'https://github.com/INDAR-Beurre/search-linux/releases/download/v1.2.0/Rill-1.2.0-x86_64.AppImage.asc',
+        browser_download_url: 'https://github.com/xBeurre/search-linux/releases/download/v1.2.0/Rill-1.2.0-x86_64.AppImage.asc',
       },
       {
         name: 'SHA256SUMS.txt',
         size: 450,
-        browser_download_url: 'https://github.com/INDAR-Beurre/search-linux/releases/download/v1.2.0/SHA256SUMS.txt',
+        browser_download_url: 'https://github.com/xBeurre/search-linux/releases/download/v1.2.0/SHA256SUMS.txt',
       },
     ],
   });
@@ -148,27 +148,27 @@ test('disambiguates multiple variants sharing the same architecture and format',
     name: 'Rill 1.2.0',
     draft: false,
     prerelease: false,
-    html_url: 'https://github.com/INDAR-Beurre/Rill/releases/tag/v1.2.0',
+    html_url: 'https://github.com/xBeurre/Rill/releases/tag/v1.2.0',
     assets: [
       {
         name: 'Rill-1.2.0-glibc2.35-x86_64.AppImage',
         size: 125000000,
-        browser_download_url: 'https://github.com/INDAR-Beurre/Rill/releases/download/v1.2.0/Rill-1.2.0-glibc2.35-x86_64.AppImage',
+        browser_download_url: 'https://github.com/xBeurre/Rill/releases/download/v1.2.0/Rill-1.2.0-glibc2.35-x86_64.AppImage',
       },
       {
         name: 'Rill-1.2.0-glibc2.44-x86_64.AppImage',
         size: 132000000,
-        browser_download_url: 'https://github.com/INDAR-Beurre/Rill/releases/download/v1.2.0/Rill-1.2.0-glibc2.44-x86_64.AppImage',
+        browser_download_url: 'https://github.com/xBeurre/Rill/releases/download/v1.2.0/Rill-1.2.0-glibc2.44-x86_64.AppImage',
       },
       {
         name: 'rill_1.2.0_ubuntu24_amd64.deb',
         size: 41000000,
-        browser_download_url: 'https://github.com/INDAR-Beurre/Rill/releases/download/v1.2.0/rill_1.2.0_ubuntu24_amd64.deb',
+        browser_download_url: 'https://github.com/xBeurre/Rill/releases/download/v1.2.0/rill_1.2.0_ubuntu24_amd64.deb',
       },
       {
         name: 'rill_1.2.0_debian12_amd64.deb',
         size: 40500000,
-        browser_download_url: 'https://github.com/INDAR-Beurre/Rill/releases/download/v1.2.0/rill_1.2.0_debian12_amd64.deb',
+        browser_download_url: 'https://github.com/xBeurre/Rill/releases/download/v1.2.0/rill_1.2.0_debian12_amd64.deb',
       },
     ],
   });
@@ -182,17 +182,17 @@ test('disambiguates multiple variants sharing the same architecture and format',
 });
 
 test('rejects untrusted URLs, query/fragment smuggling, path traversal, draft, and prerelease payloads', () => {
-  assert.equal(isTrustedGitHubUrl('http://github.com/INDAR-Beurre/Rill/releases/download/v1.1.0/x.AppImage'), null);
-  assert.equal(isTrustedGitHubUrl('https://evil.example/INDAR-Beurre/Rill/releases/download/v1.1.0/x.AppImage'), null);
+  assert.equal(isTrustedGitHubUrl('http://github.com/xBeurre/Rill/releases/download/v1.1.0/x.AppImage'), null);
+  assert.equal(isTrustedGitHubUrl('https://evil.example/xBeurre/Rill/releases/download/v1.1.0/x.AppImage'), null);
   assert.equal(isTrustedGitHubUrl('https://github.com/other-org/Rill/releases/download/v1.1.0/x.AppImage'), null);
-  assert.equal(isTrustedGitHubUrl('https://github.com/INDAR-Beurre/Rill/releases/download/v1.1.0/x.AppImage?foo=1#bar'), null);
+  assert.equal(isTrustedGitHubUrl('https://github.com/xBeurre/Rill/releases/download/v1.1.0/x.AppImage?foo=1#bar'), null);
   assert.equal(
-    isTrustedGitHubUrl('https://github.com/INDAR-Beurre/rill/releases/download/v1.1.0/Rill-1.1.0-x86_64.AppImage', 'asset'),
-    'https://github.com/INDAR-Beurre/rill/releases/download/v1.1.0/Rill-1.1.0-x86_64.AppImage',
+    isTrustedGitHubUrl('https://github.com/xBeurre/rill/releases/download/v1.1.0/Rill-1.1.0-x86_64.AppImage', 'asset'),
+    'https://github.com/xBeurre/rill/releases/download/v1.1.0/Rill-1.1.0-x86_64.AppImage',
   );
-  assert.match(API_URL, /^https:\/\/api\.github\.com\/repos\/INDAR-Beurre\/Rill\/releases\/latest$/);
+  assert.match(API_URL, /^https:\/\/api\.github\.com\/repos\/xBeurre\/Rill\/releases\/latest$/);
   assert.equal(isTrustedGitHubUrl('javascript:alert(1)'), null);
-  assert.equal(isTrustedGitHubUrl('https://github.com/INDAR-Beurre/Rill/releases/download/../evil'), null);
+  assert.equal(isTrustedGitHubUrl('https://github.com/xBeurre/Rill/releases/download/../evil'), null);
 
   assert.equal(normalizeReleasePayload({ ...LIVE_V110_FIXTURE, draft: true }), null);
   assert.equal(normalizeReleasePayload({ ...LIVE_V110_FIXTURE, prerelease: true }), null);
@@ -203,7 +203,7 @@ test('rejects untrusted URLs, query/fragment smuggling, path traversal, draft, a
       {
         name: '../../evil.AppImage',
         size: 10,
-        browser_download_url: 'https://github.com/INDAR-Beurre/Rill/releases/download/v1.1.0/evil.AppImage',
+        browser_download_url: 'https://github.com/xBeurre/Rill/releases/download/v1.1.0/evil.AppImage',
       },
       {
         name: 'Rill-spoofed.AppImage',

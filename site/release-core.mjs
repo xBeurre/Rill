@@ -1,13 +1,13 @@
-export const API_URL = 'https://api.github.com/repos/INDAR-Beurre/Rill/releases/latest';
-export const RELEASES_FALLBACK_URL = 'https://github.com/INDAR-Beurre/Rill/releases/latest';
-export const SOURCE_BUILD_URL = 'https://github.com/INDAR-Beurre/Rill#build-from-source';
+export const API_URL = 'https://api.github.com/repos/xBeurre/Rill/releases/latest';
+export const RELEASES_FALLBACK_URL = 'https://github.com/xBeurre/Rill/releases/latest';
+export const SOURCE_BUILD_URL = 'https://github.com/xBeurre/Rill#build-from-source';
 export const CACHE_KEY = 'rill.release.latest.v1';
 export const CACHE_TTL_MS = 15 * 60 * 1000;
 export const DEFAULT_TIMEOUT_MS = 8000;
 
 const TRUSTED_REPO_PREFIXES = [
-  '/INDAR-Beurre/rill/',
-  '/INDAR-Beurre/search-linux/',
+  '/xBeurre/rill/',
+  '/xBeurre/search-linux/',
 ];
 
 const PACKAGE_FORMAT_ORDER = [

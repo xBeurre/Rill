@@ -6,13 +6,13 @@ Rill draws its own native window chrome and relies on WebKitGTK instead of bundl
 
 ![Rill start page with top tabs and pinned sites](docs/screenshots/rill-f48/top-tabs-light.png)
 
-[GitHub Releases (v1.1.0)](https://github.com/INDAR-Beurre/Rill/releases) · [v1.1.0 Release Tag](https://github.com/INDAR-Beurre/Rill/releases/tag/v1.1.0) · [Limitations & Numbers](docs/LIMITS.md) · [Extension Support](docs/EXTENSIONS.md) · [Packaging Guide](packaging/README.md)
+[GitHub Releases (v1.1.0)](https://github.com/xBeurre/Rill/releases) · [v1.1.0 Release Tag](https://github.com/xBeurre/Rill/releases/tag/v1.1.0) · [Limitations & Numbers](docs/LIMITS.md) · [Extension Support](docs/EXTENSIONS.md) · [Packaging Guide](packaging/README.md)
 
 ## Release status: 1.1.0 vs. unreleased 1.2 work
 
 **Current shipped release: `1.1.0`** (`Cargo.toml` is still `version = "1.1.0"`).
 
-- **Publicly published today:** Only the frozen `v1.1.0` AppImage (`Rill-1.1.0-x86_64.AppImage`, built on Artix Linux against glibc 2.44) is published on [GitHub Releases](https://github.com/INDAR-Beurre/Rill/releases/tag/v1.1.0). Because that frozen 1.1.0 build bundled host glibc/loader libraries and targets glibc 2.44, it fails to launch on glibc < 2.44 systems such as Debian 12, Ubuntu 24.04, Fedora 43, and EL9.
+- **Publicly published today:** Only the frozen `v1.1.0` AppImage (`Rill-1.1.0-x86_64.AppImage`, built on Artix Linux against glibc 2.44) is published on [GitHub Releases](https://github.com/xBeurre/Rill/releases/tag/v1.1.0). Because that frozen 1.1.0 build bundled host glibc/loader libraries and targets glibc 2.44, it fails to launch on glibc < 2.44 systems such as Debian 12, Ubuntu 24.04, Fedora 43, and EL9.
 - **Current development state:** Wave A 1.2 features are implemented and test-backed (`T01`–`T45`, `T47`–`T50`; `T46` was already present in 1.1 and was not counted). Wave B `L01`–`L08` are integration-accepted only. `L09`–`L50` remain deferred until reviewed and verified. None of this work is a shipped or supported release claim.
 - **Unreleased 1.2 work in progress:** Native packaging recipes (`.deb`, `.rpm`, Arch `PKGBUILD`, portable `.tar.gz`), the glibc 2.36-floor AppImage builder fixes, and the next-release browser feature work exist in this repository as **unreleased candidate work** — **Rill 1.2 has not been tagged or published**. No prebuilt 1.2 downloads exist yet.
 - **Compatibility testing evidence below** was measured on frozen `1.1.0` source revision `35b9a62` packaged into local glibc 2.36 compatibility candidates (`Rill-1.1.0-x86_64-glibc2.36-r2.AppImage`, `rill_1.1.0-1_amd64.deb`, and an Arch package), **not** an unreleased 1.2 build.
@@ -35,7 +35,7 @@ Because the currently published `v1.1.0` AppImage requires glibc 2.44+, building
 - GStreamer plugins: `gst-plugins-base` and **`gst-plugins-good`** (required at runtime for `autoaudiosink`; without `gst-plugins-good`, WebKit's page process crashes on sites that initialize audio, including GitHub). Install `gst-libav` for common H.264/VP9 playback.
 
 ```sh
-git clone https://github.com/INDAR-Beurre/Rill.git
+git clone https://github.com/xBeurre/Rill.git
 cd Rill
 CARGO_TARGET_DIR=target/rill cargo build --release --bin search
 ./target/rill/release/search
@@ -51,7 +51,7 @@ The Cargo package and compiled binary remain named `search` (with `rill` used as
 
 ### Published v1.1.0 AppImage (glibc 2.44+ rolling distros only)
 
-The currently published release artifact is `Rill-1.1.0-x86_64.AppImage` on the [v1.1.0 release page](https://github.com/INDAR-Beurre/Rill/releases/tag/v1.1.0). Download both the AppImage and its `.sha256` sidecar into the same directory:
+The currently published release artifact is `Rill-1.1.0-x86_64.AppImage` on the [v1.1.0 release page](https://github.com/xBeurre/Rill/releases/tag/v1.1.0). Download both the AppImage and its `.sha256` sidecar into the same directory:
 
 ```sh
 sha256sum -c Rill-1.1.0-x86_64.AppImage.sha256
